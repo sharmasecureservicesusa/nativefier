@@ -133,7 +133,7 @@ if (require.main === module) {
     )
     .option(
       '--portable',
-      'Make the app store its user data in the app folder. WARNING: see https://github.com/nativefier/nativefier/blob/master/docs/api.md#portable for security risks',
+      'Make the app store its user data in the app folder. WARNING: see https://github.com/nativefier/nativefier/blob/master/API.md#portable for security risks',
     )
     .option(
       '--width <value>',
@@ -269,11 +269,11 @@ if (require.main === module) {
     )
     .option(
       '--global-shortcuts <value>',
-      'JSON file defining global shortcuts. See https://github.com/nativefier/nativefier/blob/master/docs/api.md#global-shortcuts',
+      'JSON file defining global shortcuts. See https://github.com/nativefier/nativefier/blob/master/API.md#global-shortcuts',
     )
     .option(
       '--browserwindow-options <json-string>',
-      'a JSON string that will be sent directly into electron BrowserWindow options. See https://github.com/nativefier/nativefier/blob/master/docs/api.md#browserwindow-options',
+      'a JSON string that will be sent directly into electron BrowserWindow options. See https://github.com/nativefier/nativefier/blob/master/API.md#browserwindow-options',
       parseJson,
     )
     .option(
