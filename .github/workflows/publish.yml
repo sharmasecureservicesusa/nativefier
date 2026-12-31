@@ -1,8 +1,5 @@
 name: publish
-on:
-  release:
-    types:
-    - created
+on: workflow_dispatch
 jobs:
   build:
     runs-on: ubuntu-latest
